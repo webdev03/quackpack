@@ -8,6 +8,10 @@
     "typecheck": {
       "dependsOn": ["^build"],
       "outputs": [".cache/tsbuildinfo.json"]
+    },
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": [".output/**"]
     }
   }
 }

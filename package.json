@@ -5,7 +5,9 @@
   "scripts": {
     "turbo": "turbo",
     "format": "turbo run format --continue -- --cache --cache-location .cache/.prettiercache",
-    "typecheck": "turbo typecheck"
+    "typecheck": "turbo typecheck",
+    "dev:extension": "(cd extension && bun run dev)",
+    "build": "turbo build"
   },
   "devDependencies": {
     "turbo": "^2.5.6"
