@@ -1,0 +1,24 @@
+{
+  "name": "quackpack",
+  "description": "The best browser extension that improves your Slack experience!",
+  "private": true,
+  "scripts": {
+    "turbo": "turbo",
+    "format": "turbo run format --continue -- --cache --cache-location .cache/.prettiercache",
+    "typecheck": "turbo typecheck"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.6"
+  },
+  "packageManager": "bun@1.2.20",
+  "workspaces": {
+    "packages": [
+      "extension/",
+      "tooling/*"
+    ],
+    "catalog": {
+      "typescript": "^5.9.2",
+      "prettier": "3.6.2"
+    }
+  }
+}
